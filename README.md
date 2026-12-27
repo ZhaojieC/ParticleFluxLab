@@ -1,13 +1,17 @@
 # ParticleFluxLab
 
 Software author: Zhaojie Chai  
-Intended repository: https://github.com/ZhaojieC/ParticleFluxLab
+Repository: https://github.com/ZhaojieC/ParticleFluxLab
 
 MIT applies to the original software code only. It does not grant rights to third-party material, publications, figures or data. All numerical examples and plots here are generated from synthetic simulations.
 
 ## Which flow did the particles reveal?
 
-Research draft. CPU-only Python 3.12. All teaching inputs and synthetic generators are included. No pretrained files required, services, downloads at run time or credentials. Use a prepared environment with the versions in requirements.txt (CPU Torch suffices). The classroom lesson is independent of the research study.
+CPU-only Python 3.12. All teaching inputs and synthetic generators are included. The classroom and design studies require no external pretrained files, services, downloads at run time or credentials. Use a prepared environment with the versions in requirements.txt (CPU Torch suffices). The classroom lesson is independent of the research study.
+
+## Two noisy readings and one reported flux
+
+The [two-frame study](supplement/README.md) is separate from the lesson, `run.sh` and the learned design transfer script `supplemental.sh`. For the correction experiment start with `cd supplement` from a fresh working copy of the repository. Use the commands in that directory's README. They check the [locked inputs](supplement/LOCK.sha256) and let you reproduce [Table 3](supplement/results/summary.csv) and [Figure 7](supplement/results/safety.pdf) using the included frozen network without training. The comparison covers current flow and a new imposed drop on simulated irregular graphs. A bound on one flow does not certify whole-graph balance.
 
 ## A five to ten minute lab
 
