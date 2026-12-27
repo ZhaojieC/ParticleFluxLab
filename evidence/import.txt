@@ -1,0 +1,2 @@
+rank 2 row residual 0.6666666666666665
+identified set [0.0, 2.9999999999999996]

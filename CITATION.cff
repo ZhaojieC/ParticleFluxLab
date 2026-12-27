@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If this software supports your research, please cite the exact version you
+  used.
+type: software
+title: ParticleFluxLab
+authors:
+- family-names: Chai
+  given-names: Zhaojie
+abstract: Identifiability of particle fluxes, conservative graph learning and Fick
+  diffusion experiments on CPU.
+repository-code: https://github.com/ZhaojieC/ParticleFluxLab
+keywords:
+- particle-transport
+- dissipative-particle-dynamics
+- inverse-problems
+- graph-neural-networks
+- scientific-machine-learning
+license: MIT

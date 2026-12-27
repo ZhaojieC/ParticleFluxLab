@@ -1,0 +1,5 @@
+family,observed,target_pass,ratio,adopt
+shift,rates,False,1.3129393176591613,False
+shift,states,False,1.3110736379405254,False
+smooth,rates,True,1.0097096999825175,True
+smooth,states,True,1.00842883567297,True
