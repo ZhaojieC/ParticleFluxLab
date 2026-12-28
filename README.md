@@ -3,7 +3,24 @@
 Software author: Zhaojie Chai  
 Repository: https://github.com/ZhaojieC/ParticleFluxLab
 
-MIT applies to the original software code only. It does not grant rights to third-party material, publications, figures or data. All numerical examples and plots here are generated from synthetic simulations.
+MIT applies to the original software code only. It does not grant rights to third-party material, publications, figures or data. The examples use analytic models and synthetic simulation data.
+
+## Can node balances determine one edge flux?
+
+Start with the [standalone NumPy demo](demo/README.md). From the repository root run
+
+```sh
+cd demo
+python demo.py
+python demo.py --fraction 0.01 --out weak.json
+python demo.py --input bridge.json --out cut.json
+python test_demo.py
+cd ..
+```
+
+Compare `demo/result.json` and `demo/weak.json`. Two laws give identical passive node histories but initial bypass flows of 2 and 1.5. Both resets distinguish them, yet the smaller reset amplifies rate errors more. The bridge example determines one edge even though the full set of weights is unresolved. Try your own JSON with the same fields.
+
+This short experiment uses exact states and linear equalities. The root [lesson](lesson.py) also covers diffusion on a ring. Use [inverse.py](inverse.py) for fixed-design constrained intervals and the separate two-frame study below for noisy concentrations. The demo needs no training or research outputs.
 
 ## Which flow did the particles reveal?
 
@@ -11,7 +28,7 @@ CPU-only Python 3.12. All teaching inputs and synthetic generators are included.
 
 ## Two noisy readings and one reported flux
 
-The [two-frame study](supplement/README.md) is separate from the lesson, `run.sh` and the learned design transfer script `supplemental.sh`. For the correction experiment start with `cd supplement` from a fresh working copy of the repository. Use the commands in that directory's README. They check the [locked inputs](supplement/LOCK.sha256) and let you reproduce [Table 3](supplement/results/summary.csv) and [Figure 7](supplement/results/safety.pdf) using the included frozen network without training. The comparison covers current flow and a new imposed drop on simulated irregular graphs. A bound on one flow does not certify whole-graph balance.
+The [two-frame study](supplement/README.md) is separate from the lesson, `run.sh` and the learned design transfer script `supplemental.sh`. For the correction experiment start with `cd supplement` from a fresh working copy of the repository. Use the commands in that directory's README. They check the [locked inputs](supplement/LOCK.sha256) and let you reproduce [Table 3](supplement/results/summary.csv) and [the original two-frame plot](supplement/results/safety.pdf) using the included frozen network without training. The comparison covers current flow and a new imposed drop on simulated irregular graphs. A bound on one flow does not certify whole-graph balance.
 
 ## A five to ten minute lab
 
