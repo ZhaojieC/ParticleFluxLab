@@ -5,6 +5,19 @@ Repository: https://github.com/ZhaojieC/ParticleFluxLab
 
 MIT applies to the original software code only. It does not grant rights to third-party material, publications, figures or data. The examples use analytic models and synthetic simulation data.
 
+## Which two sites should you measure?
+
+In the [PySensors tutorial](tutorials/pysensors/README.md), compare two sensors for reconstructing a five-site concentration field with two for estimating one edge flux. The exchange rate is known. Use a fresh Python 3.12 environment and start at the repository root.
+
+```sh
+cd tutorials/pysensors
+python -m pip install --only-binary=:all: -r requirements.txt
+python lesson.py
+python run_notebook.py
+```
+
+Open the [two-page lesson](tutorials/pysensors/LESSON.pdf) or the [notebook](tutorials/pysensors/lesson.ipynb). The repository root has a different lesson.py for triangle and ring examples. Return to the repository root before following the other examples.
+
 ## Can node balances determine one edge flux?
 
 Start with the [standalone NumPy demo](demo/README.md). From the repository root run
